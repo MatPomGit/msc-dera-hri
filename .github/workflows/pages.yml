@@ -49,7 +49,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Check documentation budgets
         run: |
-          test -s docs/operations/runbook.md
+          test -s docs/runbook.md
           python scripts/validate_documentation.py
       - name: Verify public Pages allowlist and no agent/editorial material
         run: python scripts/validate_pages.py

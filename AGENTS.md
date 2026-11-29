@@ -43,4 +43,4 @@ Follow [RESEARCH.md](RESEARCH.md#submission-first-publication-policy-author-dire
 Wynik kompilacji witryny trafia wyłącznie do ignorowanego `build/site/`, oddzielnie od źródła `site/`. Zachowuj tylko funkcjonalne katalogi, a wyniki, metody i dane przechowuj przy właściwym badaniu. Nie zmieniaj reguł publikacji ani poufności.
 
 ## Runbook (obowiązkowy)
-Utrzymuj [runbook](docs/operations/runbook.md) jako kanoniczną instrukcję operacyjną. Aktualizuj go w tym samym PR co zmiana poleceń, środowiska lub procedur awaryjnych; nie usuwaj ani nie duplikuj.
+Utrzymuj [runbook](docs/runbook.md) jako kanoniczną instrukcję operacyjną. Aktualizuj go w tym samym PR co zmiana poleceń, środowiska lub procedur awaryjnych; nie usuwaj ani nie duplikuj.
