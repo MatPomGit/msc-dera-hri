@@ -3,9 +3,9 @@ site_description: Rozwój i walidacja kwestionariusza doświadczeń afektywnych 
 site_url: https://matpomgit.github.io/arc-dera-hri/
 repo_url: https://github.com/MatPomGit/arc-dera-hri
 repo_name: MatPomGit/arc-dera-hri
-edit_uri: edit/main/pages/
-docs_dir: pages
-site_dir: site
+edit_uri: edit/main/site/
+docs_dir: site
+site_dir: build/site
 theme:
   name: readthedocs
 nav:

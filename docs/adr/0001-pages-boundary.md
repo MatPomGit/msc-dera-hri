@@ -9,10 +9,10 @@ Dotychczasowe źródło MkDocs `docs/` obejmowało zarówno opis instrumentu, ja
 
 ## Propozycja
 
-Przenieść osiem zatwierdzonych opisów naukowych do odrębnego `pages/` i publikować tylko pliki z jawnej listy `config/pages-policy.json`. Procedury agentów i wewnętrzne ADR pozostają poza witryną. Build może być automatycznie testowany, ale publikacja wymaga oddzielnego ręcznego zatwierdzenia.
+Przenieść osiem zatwierdzonych opisów naukowych do odrębnego `site/` i publikować tylko pliki z jawnej listy `config/pages-policy.json`. Procedury agentów i wewnętrzne ADR pozostają poza witryną. Build może być automatycznie testowany, ale publikacja wymaga oddzielnego ręcznego zatwierdzenia.
 
 ## Alternatywy i konsekwencje
 
-Usunięcie jednej pozycji z nawigacji nie wystarcza, ponieważ MkDocs może generować także strony spoza `nav`. Użycie całego `docs/` prowadzi do przypadkowego ujawnienia nowych plików. Oddzielne `pages/` wymaga kontroli źródeł, linków i wygenerowanej witryny, ale daje audytowalną granicę publikacji.
+Usunięcie jednej pozycji z nawigacji nie wystarcza, ponieważ MkDocs może generować także strony spoza `nav`. Użycie całego `docs/` prowadzi do przypadkowego ujawnienia nowych plików. Oddzielne `site/` wymaga kontroli źródeł, linków i wygenerowanej witryny, ale daje audytowalną granicę publikacji.
 
 ADR pozostaje propozycją do niezależnej recenzji i zatwierdzenia.

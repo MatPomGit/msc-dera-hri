@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "pages/**"
+      - "site/**"
       - "config/pages-policy.json"
       - "scripts/validate_pages.py"
       - "instruments/**"
@@ -15,7 +15,7 @@ on:
       - ".github/workflows/pages.yml"
   pull_request:
     paths:
-      - "pages/**"
+      - "site/**"
       - "config/pages-policy.json"
       - "scripts/validate_pages.py"
       - "instruments/**"
@@ -54,12 +54,12 @@ jobs:
       - name: Validate and build
         run: python -m mkdocs build --strict
       - name: Audit built HTML and assets
-        run: python scripts/validate_pages.py --built site
+        run: python scripts/validate_pages.py --built build/site
       - name: Upload Pages artifact
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: build/site
 
   deploy:
     if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
