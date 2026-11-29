@@ -1,6 +1,6 @@
 # Publiczne GitHub Pages DERA-HRI
 
-Jedynym źródłem witryny jest `pages/`; `docs/` przechowuje wewnętrzne instrukcje i dokumentację techniczną. `mkdocs.yml` wymaga `docs_dir: pages`, a `config/pages-policy.json` wymienia każdy plik publiczny. Żaden skrypt nie może kopiować całego repozytorium do witryny.
+Jedynym źródłem witryny jest `site/`; `docs/` przechowuje wewnętrzne instrukcje i dokumentację techniczną. `mkdocs.yml` wymaga `docs_dir: site`, a `config/pages-policy.json` wymienia każdy plik publiczny. Żaden skrypt nie może kopiować całego repozytorium do witryny.
 
 Na stronie nie wolno publikować instrukcji dla agentów, promptów, komentarzy redakcyjnych, poleceń do autora, instrukcji współtworzenia repozytorium, sekretów ani danych uczestników. Publiczne teksty naukowe mają wyraźnie rozdzielać hipotezę, plan i potwierdzony wynik.
 

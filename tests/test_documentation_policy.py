@@ -18,21 +18,21 @@ class DocumentationTests(unittest.TestCase):
 
     def test_questionnaire_limit_is_explicit(self):
         policy = json.loads((ROOT / "config/documentation-policy.json").read_text())
-        self.assertEqual(10000, policy["exact_limits"]["pages/questionnaire-pl.md"])
-        self.assertEqual(6000, policy["glob_limits"]["pages/**/*.md"])
+        self.assertEqual(10000, policy["exact_limits"]["site/questionnaire-pl.md"])
+        self.assertEqual(6000, policy["glob_limits"]["site/**/*.md"])
 
     def test_too_long_new_page_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "repo"
-            shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(".git", "site", "__pycache__"))
-            (root / "pages/other.md").write_text("x" * 6001)
-            self.assertTrue(any("DOC LENGTH EXCEEDED: pages/other.md" in x
+            shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(".git", "build", "__pycache__"))
+            (root / "site/other.md").write_text("x" * 6001)
+            self.assertTrue(any("DOC LENGTH EXCEEDED: site/other.md" in x
                                 for x in module.check_documentation(root)))
 
     def test_invalid_policy_path_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "repo"
-            shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(".git", "site", "__pycache__"))
+            shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(".git", "build", "__pycache__"))
             cfg = root / "config/documentation-policy.json"
             value = json.loads(cfg.read_text())
             value["exact_limits"]["../escape.md"] = 500

@@ -53,13 +53,13 @@ def check_pages(root: Path = ROOT, built: Path | None = None) -> list[str]:
         return ["PAGES POLICY: invalid public_files"]
     if len(allowed) != len(set(allowed)) or "index.md" not in allowed:
         issues.append("PAGES POLICY: duplicate or missing index.md")
-    if (data.get("source_dir"), data.get("output_dir")) != ("pages", "site"):
+    if (data.get("source_dir"), data.get("output_dir")) != ("site", "build/site"):
         issues.append("PAGES POLICY: invalid source/output boundary")
     try:
         config = (root / "mkdocs.yml").read_text(encoding="utf-8")
     except (OSError, UnicodeError):
         return ["PAGES CONFIG: cannot read mkdocs.yml"]
-    for key, expected in (("docs_dir", "pages"), ("site_dir", "site")):
+    for key, expected in (("docs_dir", "site"), ("site_dir", "build/site")):
         matches = re.findall(r"(?m)^" + re.escape(key) + r":\s*(\S+)\s*$", config)
         if matches != [expected]:
             issues.append(f"PAGES CONFIG: {key} must equal {expected} exactly")
@@ -68,7 +68,7 @@ def check_pages(root: Path = ROOT, built: Path | None = None) -> list[str]:
     navfiles = re.findall(r"(?m)^\s*-\s+[^:\n]+:\s*([-\w/]+\.md)\s*$", config)
     if not navfiles or any(n not in allowed for n in navfiles) or "index.md" not in navfiles:
         issues.append("PAGES CONFIG: navigation uses unapproved files")
-    src = root / "pages"
+    src = root / "site"
     if not src.is_dir() or src.is_symlink():
         return sorted(set(issues + ["PAGES SOURCE: missing or symlink"]))
     present: set[str] = set()
