@@ -48,7 +48,9 @@ jobs:
       - name: Test source banks and research tooling
         run: python -m unittest discover -s tests -v
       - name: Check documentation budgets
-        run: python scripts/validate_documentation.py
+        run: |
+          test -s docs/operations/runbook.md
+          python scripts/validate_documentation.py
       - name: Verify public Pages allowlist and no agent/editorial material
         run: python scripts/validate_pages.py
       - name: Validate and build

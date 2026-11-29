@@ -41,3 +41,6 @@ Follow [RESEARCH.md](RESEARCH.md#submission-first-publication-policy-author-dire
 **DoR:** cel, SHA, zakres, ryzyko R0–R3, wpływ na kwestionariusz, podstawy merytoryczne i kryteria testów. **DoD:** rzeczywiste wyniki testów na HEAD SHA, aktualne źródła, niezależny review i uprawniony merge. R0 oznacza redakcję, R1 drobną poprawkę bez zmiany instrumentu, R2 zmianę kodu, kontraktu lub polityki, R3 publikację, badanie z udziałem ludzi lub dane wrażliwe. Sam CI nie poświadcza walidacji psychometrycznej ani zgody etycznej.
 
 Wynik kompilacji witryny trafia wyłącznie do ignorowanego `build/site/`, oddzielnie od źródła `site/`. Zachowuj tylko funkcjonalne katalogi, a wyniki, metody i dane przechowuj przy właściwym badaniu. Nie zmieniaj reguł publikacji ani poufności.
+
+## Runbook (obowiązkowy)
+Utrzymuj [runbook](docs/operations/runbook.md) jako kanoniczną instrukcję operacyjną. Aktualizuj go w tym samym PR co zmiana poleceń, środowiska lub procedur awaryjnych; nie usuwaj ani nie duplikuj.
