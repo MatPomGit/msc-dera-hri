@@ -15,6 +15,17 @@ python scripts/validate_pages.py --built build/site
 
 Zweryfikuj wersję kwestionariusza, zakres zgód i kompletność pozycji. Testy techniczne i build nie stanowią dowodu trafności psychometrycznej. Nie publikuj danych uczestników ani witryny bez zgody.
 
+Sprawdź strukturę prywatnych formularzy przed agregacją, bez generowania wyników:
+
+```bash
+python tools/content_validity.py --validate-only data/E*.csv
+```
+
+Aby sprawdzić sam program bez danych, podaj pusty wzorzec
+`instruments/dera_hri_v3_expert_form.csv`. Kod wyjścia 0 potwierdza strukturę,
+a nie kompletność ocen. Kod 2 wskazuje problem z plikiem. Przekaż jeden plik na
+eksperta. Program wykrywa powtórzenie tego samego pliku, ale nie odrębne kopie.
+
 ## Diagnostyka i zatrzymanie
 Przy FAIL zapisz pierwszy błąd, dokładny SHA, polecenie i wersje narzędzi. Napraw przyczynę i powtórz właściwy test. Zatrzymuj tylko własne procesy, zachowaj wyniki częściowe. Brak danych lub środowiska oznacz NOT_RUN/UNAVAILABLE.
 
