@@ -32,17 +32,30 @@ def exact_p(ne, n):
 def load_ratings(paths, bank):
     """Require complete, untampered item inventories; allow unanswered ratings."""
     values = defaultdict(list)
+    seen_files = set()
     for path in paths:
-        with Path(path).open(encoding="utf-8-sig", newline="") as stream:
-            reader = csv.DictReader(stream)
+        path = Path(path)
+        # Compare file identities, including symlinks and hard links.
+        stat = path.stat()
+        identity = (stat.st_dev, stat.st_ino)
+        if identity in seen_files:
+            raise ValueError(f"{path}: expert form supplied more than once")
+        seen_files.add(identity)
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            reader = csv.DictReader(stream, strict=True)
             expected = {
                 "item_id", "scale", "scope", "condition", "text_en",
                 "essentiality", "relevance", "clarity", "simplicity",
                 "assigned_domain", "comment",
             }
-            if not reader.fieldnames or not expected.issubset(reader.fieldnames):
+            fields = reader.fieldnames or []
+            if not expected.issubset(fields):
                 raise ValueError(f"{path}: incomplete form headers")
+            if len(fields) != len(set(fields)):
+                raise ValueError(f"{path}: duplicate form headers")
             rows = list(reader)
+        if any(None in row or None in row.values() for row in rows):
+            raise ValueError(f"{path}: malformed form row; check the CSV columns")
         ids = [row["item_id"] for row in rows]
         if len(rows) != len(bank) or set(ids) != set(bank) or len(set(ids)) != len(ids):
             raise ValueError(f"{path}: item list differs from canonical v3")
@@ -102,12 +115,23 @@ def summarize(bank, responses):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ratings", nargs="+", help="One private CSV file per expert")
+    parser.add_argument(
+        "--validate-only", action="store_true",
+        help="Check local CSV input without producing analysis or item output",
+    )
     args = parser.parse_args()
     bank = load_bank()
     try:
         ratings = load_ratings(args.ratings, bank)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, csv.Error) as error:
         parser.error(str(error))
+    if args.validate_only:
+        print(
+            f"CSV structure valid: {len(args.ratings)} file(s), "
+            f"{len(bank)} canonical items per file.",
+            file=sys.stderr,
+        )
+        return
     results = summarize(bank, ratings)
     columns = list(results[0])
     writer = csv.DictWriter(sys.stdout, fieldnames=columns, lineterminator="\n")

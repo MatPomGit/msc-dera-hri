@@ -1,5 +1,7 @@
 """Tests for v3 review form and reproducible CVR/CVI summaries."""
 import csv
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -113,6 +115,38 @@ class ContentValidityTests(unittest.TestCase):
         self.assertEqual(second["n_essentiality"], 0)
         self.assertEqual(second["cvr"], "")
         self.assertEqual(second["i_cvi_relevance"], "")
+
+
+class ContentValidityCliTests(unittest.TestCase):
+    def invoke(self, *args):
+        return subprocess.run(
+            [sys.executable, str(ROOT / "tools/content_validity.py"), *map(str, args)],
+            capture_output=True, text=True, check=False,
+        )
+
+    def test_preflight_validates_template_without_creating_output(self):
+        result = self.invoke("--validate-only", FORM)
+        self.assertEqual(result.returncode, 0)
+        self.assertEqual(result.stdout, "")
+        self.assertIn("49 canonical items", result.stderr)
+
+    def test_preflight_rejects_duplicate_file(self):
+        result = self.invoke("--validate-only", FORM, FORM)
+        self.assertEqual(result.returncode, 2)
+        self.assertEqual(result.stdout, "")
+        self.assertIn("supplied more than once", result.stderr)
+
+    def test_cli_rejects_malformed_row_without_traceback(self):
+        with tempfile.TemporaryDirectory() as directory:
+            altered = Path(directory) / "E01.csv"
+            rows = FORM.read_text(encoding="utf-8").splitlines()
+            rows[1] = rows[1].rsplit(",", 1)[0]
+            altered.write_text("\n".join(rows) + "\n", encoding="utf-8")
+            result = self.invoke(altered)
+        self.assertEqual(result.returncode, 2)
+        self.assertEqual(result.stdout, "")
+        self.assertIn("malformed form row", result.stderr)
+        self.assertNotIn("Traceback", result.stderr)
 
 
 if __name__ == "__main__":
