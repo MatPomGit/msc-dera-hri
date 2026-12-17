@@ -6,8 +6,8 @@
 
 Ustalić, jak respondenci **rozumieją pytania, przypominają doświadczenie, wydają ocenę i przypisują ją do skali odpowiedzi**. Oceniać także kompletność treści, instrukcję i okres odniesienia. Zgodnie z metodologią [COSMIN (Terwee i in., 2018)](https://doi.org/10.1007/s11136-018-1829-0) nie można ograniczać oceny zrozumiałości wyłącznie do pojedynczych stwierdzeń.
 
-- [Oryginalny kwestionariusz v3 EN (45 + 4)](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3.csv): jedyne źródło dosłownych pytań.
-- [Pusty arkusz obserwacyjny z 49 identyfikatorami](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_cognitive_log.csv): skopiować go **osobno dla każdego uczestnika**, nie wpisywać odpowiedzi do pliku w repozytorium.
+- [Oryginalny kwestionariusz v3 EN (45 + 4)](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3.csv): jedyne źródło dosłownych pytań.
+- [Pusty arkusz obserwacyjny z 49 identyfikatorami](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_cognitive_log.csv): skopiować go **osobno dla każdego uczestnika**, nie wpisywać odpowiedzi do pliku w repozytorium.
 - Wypełnione arkusze, dane kontaktowe, nagrania i transkrypcje są **danymi prywatnymi**; przechowywać lokalnie lub instytucjonalnie według zatwierdzonego planu ochrony danych.
 
 ## Warunki rozpoczęcia
