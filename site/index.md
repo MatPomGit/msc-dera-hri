@@ -1,4 +1,4 @@
-# ARC-DERA-HRI
+# DERA-HRI
 
 **DERA-HRI** (*Dynamic Embodied Relational Affect in Human–Robot Interaction*) to rozwijany kwestionariusz doświadczeń emocjonalnych podczas bezpośredniej interakcji człowieka z robotem.
 
@@ -16,12 +16,12 @@
 
 - [Model i hipotezy](model.md)
 - [Kwestionariusz, kanały i ograniczenia skoringu](instrument.md)
-- [**Polska wersja kwestionariusza v3.0-PL**](questionnaire-pl.md) · [dokument DOCX](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_pl.docx) (tłumaczenie robocze)
+- [**Polska wersja kwestionariusza v3.0-PL**](questionnaire-pl.md) · [dokument DOCX](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_pl.docx) (tłumaczenie robocze)
 - [Plan badania trafności treściowej](content-validity.md)
 - [Wywiady poznawcze: przewodnik i arkusz](cognitive-interviews.md)
 - [Następne etapy walidacji](validation.md)
 - [Historia źródeł i wersji](sources.md)
 
-Kompletne, niezmienione teksty pozycji: [v3 EN](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3.csv), [v2.1 PL](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) i [v2 PL](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v2.csv).
+Kompletne, niezmienione teksty pozycji: [v3 EN](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3.csv), [v2.1 PL](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) i [v2 PL](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2.csv).
 
-**Kolejna bramka:** zatwierdzenie operacjonalizacji pozycji i badanie trafności treściowej; [rejestr decyzji](https://github.com/MatPomGit/arc-dera-hri/issues/1).
+**Kolejna bramka:** zatwierdzenie operacjonalizacji pozycji i badanie trafności treściowej; [rejestr decyzji](https://github.com/MatPomGit/msc-dera-hri/issues/1).
