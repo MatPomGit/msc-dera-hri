@@ -1,6 +1,6 @@
 # Kwestionariusz i administracja
 
-**Bank kandydujący:** [DERA-HRI v3.0 (EN)](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3.csv). Potwierdzono zgodność 49/49 brzmień ze źródłowym `opis-kwestionariusza_v3.docx`. Historyczne [v2.1](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) i [v2](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v2.csv) nie są równoważnymi wersjami językowymi v3.
+**Bank kandydujący:** [DERA-HRI v3.0 (EN)](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3.csv). Potwierdzono zgodność 49/49 brzmień ze źródłowym `opis-kwestionariusza_v3.docx`. Historyczne [v2.1](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) i [v2](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2.csv) nie są równoważnymi wersjami językowymi v3.
 
 | Domena | Identyfikatory v3 | Pozycje |
 | --- | --- | ---: |
@@ -14,7 +14,7 @@
 
 **Suma: 45 podstawowych + 4 dodatkowe = 49** (nie 44, jak w niektórych wstępach źródeł). M1–M3 i F1 raportować oddzielnie; F1 pyta o **przewidywany wpływ regularnych interakcji na samopoczucie**, a nie deklarowaną chęć kolejnego spotkania.
 
-**Nowy wariant językowy:** [polski dokument Word (DOCX)](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_pl.docx) · [kompletny formularz v3.0-PL w MkDocs](questionnaire-pl.md) i [bank PL (CSV)](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_pl.csv). Jest to tłumaczenie robocze z tymi samymi 49 ID, a **nie potwierdzona adaptacja psychometryczna**. Wszelkie zbierane dane wymagają oznaczenia języka i identyfikatora wersji; nie scalać wersji EN i PL bez sprawdzenia równoważności.
+**Nowy wariant językowy:** [polski dokument Word (DOCX)](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_pl.docx) · [kompletny formularz v3.0-PL w MkDocs](questionnaire-pl.md) i [bank PL (CSV)](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_pl.csv). Jest to tłumaczenie robocze z tymi samymi 49 ID, a **nie potwierdzona adaptacja psychometryczna**. Wszelkie zbierane dane wymagają oznaczenia języka i identyfikatora wersji; nie scalać wersji EN i PL bez sprawdzenia równoważności.
 
 ## Proponowana administracja
 
@@ -43,4 +43,4 @@ SEI 12–15 odpowiadają odpowiednio za ruch, głos, gesty i mimikę. Jeśli kan
 
 W v3 powróciły sformułowania krytykowane w recenzji v2.1: **EAR 11** łączy przewidywalność z kontrolą; **SEI 19/22** wprowadzają interpretowanie intencji i sztuczność; **SAP 26/32** sugerują przyczyny lub narzucają związek przyczynowy. Ponadto MP-D koncentruje się na przypisywanej sprawczości, nie pełnym rozumieniu *mind perception*.
 
-Do oceny przed pilotażem dostępny jest [formularz ekspercki zawierający całe 49 pozycji](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_expert_form.csv) (cztery modułowe są opcjonalne). **Nie modyfikować pozycji w istniejącym pliku**: rewizja wymaga nowego banku i rejestru decyzji. Zobacz [trafność treściową](content-validity.md) i [otwarte Issue #1](https://github.com/MatPomGit/arc-dera-hri/issues/1).
+Do oceny przed pilotażem dostępny jest [formularz ekspercki zawierający całe 49 pozycji](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_expert_form.csv) (cztery modułowe są opcjonalne). **Nie modyfikować pozycji w istniejącym pliku**: rewizja wymaga nowego banku i rejestru decyzji. Zobacz [trafność treściową](content-validity.md) i [otwarte Issue #1](https://github.com/MatPomGit/msc-dera-hri/issues/1).
