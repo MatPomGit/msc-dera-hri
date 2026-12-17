@@ -25,3 +25,7 @@
 Kompletne, niezmienione teksty pozycji: [v3 EN](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3.csv), [v2.1 PL](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) i [v2 PL](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2.csv).
 
 **Kolejna bramka:** zatwierdzenie operacjonalizacji pozycji i badanie trafności treściowej; [rejestr decyzji](https://github.com/MatPomGit/msc-dera-hri/issues/1).
+
+## Powiązanie z programem ARC
+
+Walidacja psychometryczna jest przedmiotem [MSC-DERA-P01 w ARC-NEURO](https://github.com/MatPomGit/arc-neuro/tree/main/manuscripts/MSC-DERA-P01). Niniejsza witryna opisuje rozwój instrumentu, a nie odrębne zakończone badanie. Aktualny projekt walidacji pozostaje na etapie prospektywnym.
