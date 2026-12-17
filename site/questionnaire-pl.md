@@ -2,9 +2,9 @@
 
 **Wariant PL: tłumaczenie robocze v3.0-PL, 27.10.2026. Nie jest to zwalidowana adaptacja językowa.**
 
-**[Pobierz polski kwestionariusz w formacie Word (DOCX)](https://github.com/MatPomGit/arc-dera-hri/raw/refs/heads/main/instruments/dera_hri_v3_pl.docx)** · [Plik Word w repozytorium](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_pl.docx).
+**[Pobierz polski kwestionariusz w formacie Word (DOCX)](https://github.com/MatPomGit/msc-dera-hri/raw/refs/heads/main/instruments/dera_hri_v3_pl.docx)** · [Plik Word w repozytorium](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_pl.docx).
 
-Dokument zawiera pełne polskie brzmienie 45 pozycji głównych oraz M1–M3/F1. Identyfikatory, kolejność, domeny i warunkowość odpowiadają [angielskiemu bankowi v3](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3.csv). [Plik CSV z tekstami PL](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v3_pl.csv) służy do dalszego opracowania. Nie łączyć wyników PL i EN bez sprawdzenia równoważności.
+Dokument zawiera pełne polskie brzmienie 45 pozycji głównych oraz M1–M3/F1. Identyfikatory, kolejność, domeny i warunkowość odpowiadają [angielskiemu bankowi v3](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3.csv). [Plik CSV z tekstami PL](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_pl.csv) służy do dalszego opracowania. Nie łączyć wyników PL i EN bez sprawdzenia równoważności.
 
 ## Instrukcja dla osoby badanej
 
@@ -149,7 +149,7 @@ Przed chwilą zakończono interakcję z robotem. Poniższe stwierdzenia dotyczą
 
 - Zachowano znaczenia i także **problematyczne sformułowania oryginału**, m.in. EAR 11, SEI 19/22, SAP 26/32. Tłumaczenie nie jest korektą modelu ani zmianą konstruktów.
 - Przed badaniem głównym wymagana jest niezależna ocena dwujęzycznych ekspertów, wywiady poznawcze po polsku i sprawdzenie równoważności pomiarowej.
-- Polski bank historyczny [v2.1](https://github.com/MatPomGit/arc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) służy wyłącznie jako źródło terminologii; nie zastępuje tłumaczenia v3.
+- Polski bank historyczny [v2.1](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v2_1.csv) służy wyłącznie jako źródło terminologii; nie zastępuje tłumaczenia v3.
 - Pytanie F1 dotyczy przewidywanego wpływu na samopoczucie, a nie bezpośredniej intencji ponownego kontaktu.
 - Metodyka i historia: [instrument](instrument.md), [wywiady poznawcze](cognitive-interviews.md), [źródła](sources.md).
 
