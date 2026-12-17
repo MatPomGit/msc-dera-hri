@@ -21,6 +21,10 @@ Założenia o pięciu domenach, wpływie MP na SEI–SAP i relacji SEI–SAP–R
 - Test–retest interpretować jako zgodność reakcji na **porównywalną interakcję**, nie automatycznie stabilność cechy.
 - Raportować wyniki zerowe, rozbieżności między modelami i zmiany wobec prerejestracji.
 
-Źródłowe propozycje: `N=300–500` na analizy czynnikowe, harmonogram **42 miesięcy**, α/ω ≥0,80, CFI/TLI ≥0,95, RMSEA ≤0,06, SRMR ≤0,08, `ΔR²≥10%` i próg CVR. **Żadna z nich nie jest zatwierdzonym wynikiem ani uniwersalną bramką**. Liczebność oraz decyzje statystyczne dobrać do identyfikowalności modeli i precyzji.
+Historyczne propozycje: `N=300–500` na analizy czynnikowe, harmonogram **42 miesięcy**, α/ω ≥0,80, CFI/TLI ≥0,95, RMSEA ≤0,06, SRMR ≤0,08, `ΔR²≥10%` i próg CVR. **Żadna z nich nie jest zatwierdzonym wynikiem ani uniwersalną bramką**. Liczebność oraz decyzje statystyczne dobrać do identyfikowalności modeli i precyzji.
 
 Protokół ekspercki i definicje CVR/CVI: [trafność treściowa](content-validity.md). Historia źródeł: [sources.md](sources.md).
+
+## Aktualny projekt walidacji MSC-DERA-P01
+
+[Protokół ARC-NEURO v1.1.0 (13.12.2026)](https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-DERA-P01/protocol.md) przewiduje niezależne próby EFA i CFA, polichoryczną EFA z rotacją ukośną oraz ordinalną CFA z preferowanym WLSMV po kwalifikacji implementacji. Porównanie obejmuje modele jedno-, cztero- i pięcioczynnikowy. Plan symulacji obejmuje N = 400, 600, 800 i 1000 osobno dla EFA i CFA; scenariusz 800 + 800 nie jest zatwierdzoną liczebnością. Badanie pozostaje prospektywne, bez potwierdzonych danych walidacyjnych.
