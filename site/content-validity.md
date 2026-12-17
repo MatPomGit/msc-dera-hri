@@ -48,7 +48,7 @@ Literatura: [Ayre i Scally 2014](https://doi.org/10.1177/0748175613513808), [Pol
 
 Przewodnik: [protokół wywiadów poznawczych](cognitive-interviews.md); [pusty arkusz obserwacji 49 pozycji](https://github.com/MatPomGit/msc-dera-hri/blob/main/instruments/dera_hri_v3_cognitive_log.csv). Uzupełniono neutralne sondy, kodowanie trudności, kontrolę warunków SEI i rozróżnienie danych jakościowych od skoringu.
 
-Propozycja **15–20 osób**, dwie rundy: **10**, potem **5–10** po modyfikacjach. Zastosować *think-aloud* i neutralne pytania o zrozumienie, przypomnienie doświadczenia, ocenę i wybór kategorii.
+Aktualny [protokół MSC-DERA-P01](https://github.com/MatPomGit/arc-neuro/blob/main/manuscripts/MSC-DERA-P01/protocol.md) przewiduje **20 osób w dwóch rundach** wywiadów poznawczych. Zastosować *think-aloud* i neutralne pytania o zrozumienie, przypomnienie doświadczenia, ocenę i wybór kategorii.
 
 Priorytet: kierunki EAR/RAR, SEI 16 i warunki kanałów, nakładanie się SEI–SAP, mentalizacja MP i [wcześniej krytykowane sformułowania](instrument.md#pozycje-wymagające-oceny-treści).
 
